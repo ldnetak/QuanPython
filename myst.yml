@@ -10,7 +10,7 @@ project:
     - qubits
     - entanglement
     - jupyter notebooks
-  github: https://github.com/<your-github-username>/<your-repo-name>
+  github: https://github.com/ldnetak/QuanPython
   toc:
     - file: index.md
     - file: modules/01-qubits-and-superposition.ipynb
@@ -35,4 +35,4 @@ site:
     - title: Course Home
       url: /
     - title: GitHub Repo
-      url: https://github.com/<your-github-username>/<your-repo-name>
+      url: https://github.com/ldnetak/QuanPython
