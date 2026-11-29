@@ -1,0 +1,38 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: basics-of-quantum-information
+  title: Basics of Quantum Information
+  description: Hands-on Jupyter notebooks covering qubits, single- and multi-qubit gates, entanglement, quantum protocols, and introductory algorithms.
+  keywords:
+    - quantum information
+    - quantum computing
+    - qubits
+    - entanglement
+    - jupyter notebooks
+  github: https://github.com/<your-github-username>/<your-repo-name>
+  toc:
+    - file: index.md
+    - file: modules/01-qubits-and-superposition.ipynb
+      title: "01. Classical vs. Quantum Bits"
+    - file: modules/02-single-qubit-gates.ipynb
+      title: "02. Bloch Sphere & Single-Qubit Gates"
+    - file: modules/03-multi-qubit-systems.ipynb
+      title: "03. Multi-Qubit Systems & Tensor Products"
+    - file: modules/04-entanglement-bell-states.ipynb
+      title: "04. Entanglement & Bell States"
+    - file: modules/05-quantum-protocols.ipynb
+      title: "05. Core Quantum Protocols"
+    - file: modules/06-algorithms-and-noise.ipynb
+      title: "06. Intro to Quantum Algorithms & Noise"
+
+site:
+  template: book-theme
+  title: Basics of Quantum Information
+  options:
+    folders: true
+  nav:
+    - title: Course Home
+      url: /
+    - title: GitHub Repo
+      url: https://github.com/<your-github-username>/<your-repo-name>
